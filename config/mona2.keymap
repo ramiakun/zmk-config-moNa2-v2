@@ -159,7 +159,7 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&kp LANGUAGE_1 &kp L &kp I &kp A &kp ENTER>,
+                <&kp LANGUAGE_1 &kp L &kp I &kp A>,
                 <&macro_wait_time 1>,
                 <&kp TAB>,
                 <&macro_wait_time 1>,
